@@ -1,0 +1,144 @@
+/* Custom css to overide the original styling (the bootstrap CSS file is almost 11,000 lines long, this makes it so I don't have to go through all of that)*/ 
+
+/* Colors */
+:root {
+    --page-bg: #121218;
+    --alternate-bg: #1b1b24;
+    --panel-bg: #24242e;
+    --page-text: #f5f5f5;
+    --muted-text: #c5c3cf;
+    --cyan: #6EFFFA;
+}
+
+body {
+    background: var(--page-bg); 
+    color: var(--page-text); 
+}
+
+.navbar-custom { 
+    background: #09090e; 
+}
+.navbar-custom .navbar-brand { 
+    color: var(--cyan); white-space: normal; 
+}
+.navbar-custom .navbar-nav .nav-link { 
+    color: var(--page-text); 
+}
+.navbar-custom .navbar-nav .nav-link:hover { 
+    color: var(--cyan); 
+}
+
+header.masthead {
+    background: radial-gradient(ellipse at top right, #85283b, transparent 80%), #191925;
+    padding: 10rem 0 5rem;
+}
+header.masthead .masthead-content .masthead-heading { 
+    font-size: clamp(2.3rem, 6vw, 4.5rem); 
+}
+header.masthead .masthead-content .masthead-subheading { 
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem); 
+    font-weight: 400; margin-top: 1rem; 
+}
+
+/* Category colors */
+.new-word { 
+    --accent: #6EFFFA; 
+}
+.repurposed-word { 
+    --accent: #FF5C7C; 
+}
+.abbreviation { 
+    --accent: #6EFFFA; 
+}
+.modification { 
+    --accent: #FF5C7C; 
+}
+.other { 
+    --accent: #6EFFFA; 
+}
+
+/* Catagory Layout stuff */ 
+.category-section { 
+    scroll-margin-top: 100px; 
+    border-bottom: 1px solid #353541; 
+}
+/*Alternate background*/
+.category-section:nth-of-type(even) { 
+    background: var(--alternate-bg); 
+}
+
+.term-display {
+    background: var(--panel-bg);
+    border: 1px solid #3b3b49;
+    border-top: 4px solid var(--accent);
+    border-radius: 1rem;
+    min-height: 220px;
+    padding: 2rem 1rem;
+    display: grid;
+    align-content: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.term-pair { 
+    display: flex; 
+    flex-direction: column; 
+    gap: .15rem; 
+}
+.term-pair + .term-pair { 
+    border-top: 1px solid #3b3b49; 
+    padding-top: 1rem; 
+}    
+.term-pair strong { 
+    color: var(--accent); 
+    font-size: clamp(1.6rem, 4vw, 3rem); 
+    line-height: 1.15; 
+    overflow-wrap: anywhere; 
+}
+.term-pair span { 
+    color: var(--muted-text); 
+}
+
+/* Expandable table and progress bar styling */
+.location-label { 
+    display: flex; 
+    justify-content: space-between; 
+    color: var(--muted-text); 
+    font-size: .85rem; 
+}
+.location-chart .progress { 
+    height: .55rem; 
+    background: #3b3b49; 
+}
+.location-chart .progress-bar { 
+    background: var(--accent); 
+}
+
+.category-button {
+    --bs-btn-color: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: #121218;
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-active-color: #121218;
+    --bs-btn-active-bg: var(--accent);
+    --bs-btn-active-border-color: var(--accent);
+}
+.category-button:focus-visible { 
+    outline: 2px solid var(--accent); 
+    outline-offset: 4px; 
+}
+
+.category-section .table a { 
+    color: var(--cyan); 
+}
+.category-section caption { 
+    color: var(--muted-text); 
+}
+.category-section th, .category-section td { 
+    padding: .75rem; 
+}
+.category-section td:nth-child(n+3) { 
+    white-space: nowrap; 
+}
+
